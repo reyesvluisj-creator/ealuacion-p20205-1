@@ -99,8 +99,9 @@ header{
 .card{
     flex-basis: calc(33.3% - 2rem);
     margin: 2rem;
-    border: solid .1rem;
-    height: 55rem;
+    border: solid .1rem #e1e1e1;
+    height: auto;
+    padding-bottom: 2rem;
 }
 
 .card-contenido h3{
@@ -115,7 +116,7 @@ header{
 }
 
 .card-contenido a{
-    background-color: orange;
+    background-color: #ffc107;
     padding: 1rem 4rem;
     text-decoration: none;
     color: black;
@@ -127,4 +128,82 @@ header{
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+/* Nuevos estilos para Sobre Nosotros */
+.titulo-seccion {
+    color: #ffc107; /* Letra amarilla/dorada */
+    text-align: center;
+    font-size: 4rem;
+}
+
+.contenido-nosotros {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.contenido-nosotros p {
+    color: #333; /* Texto oscuro para que se lea en fondo blanco */
+    margin-bottom: 2rem;
+}
+
+.btn-saber-mas {
+    display: inline-block;
+    background-color: #ffc107;
+    padding: 1.5rem 4rem;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    border-radius: 3rem;
+    margin-top: 2rem;
+}
+
+/* Estilos del formulario */
+.formulario {
+    max-width: 80rem; /* Limita el ancho del formulario */
+    margin: 0 auto 5rem auto; /* Lo centra horizontalmente */
+}
+
+.campo {
+    margin-bottom: 2rem;
+}
+
+.campo label {
+    display: block; /* Pone el texto arriba del input */
+    font-weight: bold;
+    margin-bottom: .5rem;
+}
+
+.campo input, 
+.campo textarea {
+    width: 100%;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+}
+
+.btn-enviar {
+    width: 100%; /* Botón ancho como en el prototipo */
+    background-color: #ffc107;
+    border: none;
+    padding: 1.5rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+/* Asegúrate de que los textos del footer queden centrados y separados */
+.bg-black {
+    background-color: black;
+    height: auto; /* Cambiado de 30rem a auto para mejor adaptabilidad */
+    padding-bottom: 3rem;
+}
+
+/* Modifica la clase contenedor para que los textos en el footer se vean bien */
+footer .contenedor p {
+    color: white;
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 1.4rem;
 }
